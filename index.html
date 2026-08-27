@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harbor — local budget</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="storageBanner" class="storage-banner hidden"></div>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">H</div>
+        <div>
+          <h1>Harbor</h1>
+          <small>Every pound a job</small>
+        </div>
+      </div>
+      <button class="nav-btn active" data-view="budget">Budget</button>
+      <button class="nav-btn" data-view="transactions">Transactions</button>
+      <button class="nav-btn" data-view="accounts">Accounts</button>
+      <button class="nav-btn" data-view="goals">Goals</button>
+      <button class="nav-btn" data-view="reports">Reports</button>
+      <button class="nav-btn" data-view="settings">Settings</button>
+
+      <div class="month-switch">
+        <div class="month-row">
+          <button class="icon-btn" id="prevMonth">‹</button>
+          <strong id="monthLabel">August 2026</strong>
+          <button class="icon-btn" id="nextMonth">›</button>
+        </div>
+        <div class="ready-pill" id="readyPill">
+          Ready to assign
+          <b>£0.00</b>
+        </div>
+        <div class="save-status" id="saveStatus">Saved on this computer</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section id="view-budget"></section>
+      <section id="view-transactions" class="hidden"></section>
+      <section id="view-accounts" class="hidden"></section>
+      <section id="view-goals" class="hidden"></section>
+      <section id="view-reports" class="hidden"></section>
+      <section id="view-settings" class="hidden"></section>
+    </main>
+  </div>
+
+  <div id="modalRoot"></div>
+  <script src="app.js"></script>
+</body>
+</html>

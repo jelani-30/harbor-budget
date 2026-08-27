@@ -1,0 +1,17 @@
+Harbor on Windows + Chrome
+==========================
+
+EASIEST
+1. Download Harbor.html from this repo (green Code button, or open Harbor.html then Ctrl+S).
+2. Open the saved file in Chrome.
+3. Type amounts, press Enter, look for Saved in the sidebar.
+
+BETTER (saves reliably)
+1. Click the green Code button on GitHub.
+2. Choose Download ZIP.
+3. Unzip to Documents\harbor
+4. Install Python if needed: https://www.python.org/downloads/  (tick Add Python to PATH)
+5. Double-click start.bat
+6. Chrome should open http://127.0.0.1:8765
+
+If Chrome says the file is dangerous, click Keep.
