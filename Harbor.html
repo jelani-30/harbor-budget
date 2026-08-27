@@ -1225,15 +1225,17 @@ function openModal(title, bodyHtml, onSubmit, submitLabel = "Save") {
     </form>
   </div></div>`);
   root.appendChild(wrap);
-  wrap.querySelector("#mCancel").onclick = () => { root.innerHTML = ""; };
-  wrap.querySelector(".modal-back").addEventListener("click", (e) => {
-    if (e.target.classList.contains("modal-back")) root.innerHTML = "";
+  const cancel = wrap.querySelector("#mCancel");
+  if (cancel) cancel.onclick = () => { root.innerHTML = ""; };
+  wrap.addEventListener("click", (e) => {
+    if (e.target === wrap) root.innerHTML = "";
   });
-  wrap.querySelector("form").onsubmit = (e) => {
+  const form = wrap.querySelector("form");
+  form.addEventListener("submit", (e) => {
     e.preventDefault();
-    onSubmit(new FormData(e.target));
+    onSubmit(new FormData(form));
     root.innerHTML = "";
-  };
+  });
   const first = wrap.querySelector("input, select");
   if (first) setTimeout(() => first.focus(), 30);
 }
